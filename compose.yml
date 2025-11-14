@@ -1,0 +1,6 @@
+services:
+  client-bridge-acha:
+    image: client-bridge-acha
+    container_name: "client-bridge-acha"
+    build:
+      context: ./client

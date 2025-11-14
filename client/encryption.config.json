@@ -1,0 +1,32 @@
+{
+  "strategies": [
+    {
+      "key": "aes",
+      "modulePath": "./src/encriptacion/ProcesoEncriptarAES",
+      "className": "ProcesoEncriptarAES",
+      "name": "Cifrado AES",
+      "description": "Cifrado AES"
+    },
+    {
+      "key": "des",
+      "modulePath": "./src/encriptacion/ProcesoEncriptarDES",
+      "className": "ProcesoEncriptarDES",
+      "name": "Cifrado DES",
+      "description": "Cifrado DES"
+    },
+    {
+      "key": "xor",
+      "modulePath": "./src/encriptacion/ProcesoEncriptarXOR",
+      "className": "ProcesoEncriptarXOR",
+      "name": "Cifrado XOR",
+      "description": "Cifrado XOR"
+    },
+    {
+      "key": "no",
+      "modulePath": "./src/encriptacion/ProcesoSinEncriptar",
+      "className": "ProcesoSinEncriptar",
+      "name": "Sin cifrado",
+      "description": "Sin cifrado"
+    }
+  ]
+}
